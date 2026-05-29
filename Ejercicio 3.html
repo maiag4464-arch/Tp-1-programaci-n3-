@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Calculadora</title>
+    </head>
+    <body>
+        <script>
+            let num1 = num(prompt("Ingrese el primer número:"));
+            let num2 = num(prompt("Ingrese el segundo número:"));
+            let operacion = prompt("Ingrese un operador (+, -, *, /):");
+
+        
+            let resultado;
+            resultado =
+            operacion === "+" ? num1 + num2 :
+            operacion === "-" ? num1 - num2 :
+            operacion === "*" ? num1 * num2 :
+            operacion === "/" ? (num2 !== 0 ? num1 / num2 : "Error: División por cero") : "Operación no válida";
+            operacion === "%" ? (num2 !== 0 ? num1 % num2 : "Error: División por cero") : resultado;  
+            
+            document.write("resultado:" + resultado);
+        </script>
+    </body> 
+</html>
